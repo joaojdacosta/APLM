@@ -349,7 +349,7 @@ Neste exercício, pretende-se criar uma aplicação de notas simples utilizando 
 
 MVVM significa Model-View-ViewModel e é um padrão arquitectural que permite a separação do desenvolvimento da interface gráfica do utilizador da lógica de negócio e dos dados da aplicação.
 
-![Padrão Arquitectural MVVM]([https://](https://developer.android.com/topic/libraries/architecture/images/final-architecture.png))
+![Padrão Arquitectural MVVM](./img/final-architecture.png)
 
 * **Model**: Representa os dados e a lógica de negócio da aplicação.
 * **View**: Apresenta a interface de utilizador e observa o ViewModel.
